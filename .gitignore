@@ -14,3 +14,16 @@ build/
 .streamlit/secrets.toml
 .env
 .env.*
+
+# Secrets and local env
+*.pem
+*.key
+# Python
+venv/
+.coverage
+htmlcov/
+# Local data dumps
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
