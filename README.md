@@ -6,15 +6,15 @@ Shapes mirror production problems from Drake Talley's resume (higher-ed retentio
 
 **Author:** Drake Talley · [draketalley.ai](https://draketalley.ai) · [github.com/cdtalley](https://github.com/cdtalley)
 
-## Why this repo exists
+## What this repo covers
 
-Hiring managers for Staff / Senior Data Scientist roles often want to see:
+Staff and senior data science work comes down to three things, and each case study here demonstrates one or more:
 
-1. Can you turn an ambiguous business question into a measurable outcome?
-2. Can you keep evaluation honest (leakage, held-out metrics, calibration)?
-3. Can you stand up product analytics and experiments, not only a model notebook?
+1. Turning an ambiguous business question into a measurable outcome.
+2. Keeping evaluation honest: leakage checks, held-out metrics, calibration.
+3. Standing up product analytics and experiments, not only a model notebook.
 
-This repo answers those with runnable notebooks and small Python packages.
+Each one ships as a runnable notebook backed by small Python packages.
 
 ## Case studies (synthetic twins)
 
@@ -26,7 +26,7 @@ This repo answers those with runnable notebooks and small Python packages.
 | `04_product_analytics` | Subscriber / Looker product analytics | KPI tree, funnel, cohort retention, dashboard-ready aggregates |
 | `05_experimentation` | Evidence bar / kill bad hypotheses | Power, CUPED-style variance reduction, sequential peeking caution |
 
-Related public twins you may already know:
+Related public repos:
 
 - [Student-Prediction](https://github.com/cdtalley/Student-Prediction)
 - [SentinelAI](https://github.com/cdtalley/SentinelAI)
