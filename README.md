@@ -20,7 +20,7 @@ Each one ships as a runnable notebook backed by small Python packages.
 
 | Case | Resume anchor | What you will see |
 |------|---------------|-------------------|
-| `01_retention_outreach` | Collegis / prismbase churn + outreach | Leakage audit, prediction-time features, held-out AUC, intervention bands |
+| `01_retention_outreach` | Higher-education churn and outreach pattern | Leakage audit, prediction-time features, held-out AUC, intervention bands |
 | `02_device_risk` | Field-device predictive maintenance | Survival-style risk scores, precision@k for ops, failure reduction framing |
 | `03_fraud_scoring` | Federal / bank fraud lift | Class imbalance, threshold tuning with ops cost, SHAP, drift (PSI) |
 | `04_product_analytics` | Subscriber / Looker product analytics | KPI tree, funnel, cohort retention, dashboard-ready aggregates |
