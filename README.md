@@ -1,5 +1,28 @@
 # Predictive Analytics Showcase
 
+## In plain language
+
+These notebooks are synthetic twins of problems on Drake Talley's CV: Collegis Education churn and outreach, device risk, fraud scoring, product analytics, and experiments. The tables are generated here. They are not client extracts, and the 0.81 Collegis AUC is not a number this repo prints.
+
+Who it is for: reviewers who want to see the evaluation helpers, not a production deployment.
+
+How it works:
+
+1. A notebook builds a small synthetic frame.
+2. Shared helpers in `src/metrics.py` score a held-out ranking.
+3. Tests check those helpers on tiny arrays.
+
+Quickstart:
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install pytest numpy pandas scikit-learn
+pytest tests/test_metrics.py -q
+```
+
+Limits: synthetic data only. Notebook charts are illustrations.
+
+
 Public portfolio of **predictive analytics and product data science** work, using **synthetic data only**.
 
 Shapes mirror production problems from Drake Talley's CV (Collegis Education churn and student outreach, device risk, fraud scoring, product analytics, experiment rigor). No client PII. No employer data. The notebooks use synthetic data, not Collegis records.
