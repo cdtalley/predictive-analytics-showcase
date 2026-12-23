@@ -1,6 +1,6 @@
 # Predictive Analytics Showcase
 
-This repository is a public portfolio of predictive analytics and product data science case studies. It turns resume-shaped problems—Collegis Education churn and student outreach, device failure risk, fraud scoring, product analytics, and experiment rigor—into runnable examples with leakage checks, held-out ranking metrics, and shared evaluation helpers. Each case builds a fixed-seed synthetic table (not client extracts), scores a held-out ranking with helpers in `src/metrics.py`, and is covered by unit tests on those helpers. No client PII. No employer data.
+This repository is a public portfolio of predictive analytics and product data science case studies. It turns resume-shaped problems into runnable examples with leakage checks, held-out ranking metrics, and shared evaluation helpers: Collegis Education churn and student outreach, device failure risk, fraud scoring, product analytics, and experiment rigor. Each case builds a fixed-seed synthetic table (not client extracts), scores a held-out ranking with helpers in `src/metrics.py`, and is covered by unit tests on those helpers. No client PII. No employer data.
 
 **Author:** Drake Talley · [draketalley.ai](https://www.draketalley.ai) · [github.com/cdtalley](https://github.com/cdtalley)
 
