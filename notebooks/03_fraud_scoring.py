@@ -1,4 +1,4 @@
-"""Case 03 — Fraud scoring with imbalance, thresholds, PSI drift."""
+"""Case 03 — Fraud scoring with imbalance, ranking metrics, and PSI drift."""
 
 from __future__ import annotations
 

@@ -1,6 +1,6 @@
 """Case 01 — Retention / outreach risk (Collegis-shaped synthetic twin).
 
-Demonstrates: leakage audit, prediction-time feature set, held-out AUC, SHAP.
+Demonstrates: leakage audit, prediction-time feature set, held-out AUC, precision@k.
 """
 
 from __future__ import annotations
@@ -80,7 +80,6 @@ def main() -> None:
     proba = clf.predict_proba(X_test)[:, 1]
     print(f"Held-out AUC: {held_out_auc(y_test, proba):.3f}")
     print(f"Precision@10%: {precision_at_k(y_test, proba, 0.10):.3f}")
-    print("Ready for SHAP on transformed matrix in an interactive session.")
 
 
 if __name__ == "__main__":
