@@ -1,6 +1,6 @@
 numpy>=1.26
 pandas>=2.2
 scikit-learn>=1.5
-xgboost>=2.0
+xgboost>=3.5.0
 scipy>=1.11
 streamlit>=1.36
